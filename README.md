@@ -37,6 +37,9 @@ Añade aquí tu nombre mediante una rama y una pull request.
 2. ¿Los datos permiten medir conversiones por persona o solo por visita?
 3. ¿Qué archivos han cambiado en la pull request?
 
+## Definición de KPI
+Un KPI (Key Performance Indicator, o indicador clave de rendimiento / desempeño) es una métrica cuantificable que mide el progreso hacia un objetivo específico. Sirve para evaluar el rendimiento de una empresa, proyecto, equipo o estrategia y tomar decisiones basadas en datos.
+
 ## KPI: tasa de conversión
 Tenemos que calcular la tasa de conversión de la siguiente manera:
 Fórmula: tasa de conversión = visitas con conversión / total de visitas × 100
